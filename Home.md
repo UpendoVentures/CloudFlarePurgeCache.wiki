@@ -2,9 +2,16 @@
 This open-source module allows you to authorize end-users to be able to clear the cache on CloudFlare with a single click.  
 
 ## How to Use  
-1. Install like normal.  
+1. [Install the module](https://www.youtube.com/watch?v=MgLaV0J_eLk&list=PLojRGd54eWTiK-0y8o5EBYVcCY2yzhTZk&index=4&t=18s) like normal.  
+
 2. The module will create a CloudFlare Cache link for you in the persona bar and add the module to the page for you.  
+
+IMAGE
+
 3. Update the module settings to add your ZoneID, API Key (token), and account e-mail address.  
+
+IMAGE
+
 4. Save the changes and you're up and running!  
 
 ## How to Troubleshoot  
