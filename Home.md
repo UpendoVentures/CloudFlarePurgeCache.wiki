@@ -18,7 +18,7 @@ This open-source module allows you to authorize end-users to be able to clear th
 
 ![CloudFlare Purge Cache Module](https://github.com/UpendoVentures/CloudFlarePurgeCache/blob/01.00.01/.github/Images/uvm-cfpc-main-view-01.png)  
 
-If the settings are correct, you'll see an image as illustrated below.
+If the settings are correct, you'll see a success message as illustrated below.
 
 ![CloudFlare Cache Purged](https://github.com/UpendoVentures/CloudFlarePurgeCache/blob/01.00.01/.github/Images/uvm-cfpc-success.png)  
 
