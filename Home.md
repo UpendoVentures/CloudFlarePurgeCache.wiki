@@ -22,7 +22,7 @@ If the settings are correct, you'll see a success message as illustrated below.
 
 ![CloudFlare Cache Purged](https://github.com/UpendoVentures/CloudFlarePurgeCache/blob/01.00.01/.github/Images/uvm-cfpc-success.png)  
 
-If the settings are not correct, you'll an error instead.  
+If the settings are not correct, you'll see an error instead.  If this occurs, review [the troubleshooting page](https://github.com/UpendoVentures/CloudFlarePurgeCache/wiki/How-to-Troubleshoot).  
 
 ![CloudFlare Purge Cache Module Error](https://github.com/UpendoVentures/CloudFlarePurgeCache/blob/01.00.01/.github/Images/uvm-cfpc-failure.png)  
 
