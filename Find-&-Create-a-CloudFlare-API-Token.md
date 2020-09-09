@@ -1,6 +1,6 @@
 1. First, log into [CloudFlare](https://dash.cloudflare.com).  
 
-2.  Next, go to your Account/Profile page.  
+2.  Next, go to your Account/Profile page on the right-side of the page.  
 
 ![CloudFlare: My Profile](https://github.com/UpendoVentures/CloudFlarePurgeCache/blob/master/.github/Images/uvm-cloudflare-my-account.png)  
 
