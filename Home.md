@@ -14,6 +14,16 @@ IMAGE
 
 4. Save the changes and you're up and running!  
 
+5. Click the button to clear the cache.  
+
+If the settings are correct, you'll see an image like seen below.
+
+IMAGE
+
+If the settings are not correct, you'll an error instead.  
+
+IMAGE
+
 ## How to Troubleshoot  
 If you're running into issues, update the DotNetNuke.Log4Net.config file in the root of your website to have the Debug setting turned on like seen below.  
 
