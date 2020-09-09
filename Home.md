@@ -8,7 +8,7 @@ This open-source module allows you to authorize end-users to be able to clear th
 
 ![CloudFlare Purge page](https://github.com/UpendoVentures/CloudFlarePurgeCache/blob/01.00.01/.github/Images/uvm-cfpc-persona-bar-menu-item.png)  
 
-3. Update the module settings to add your ZoneID, API Key (token), and account e-mail address.  
+3. Update the module settings to add your ZoneID, API Key (token), and account e-mail address ([see the documentation](https://github.com/UpendoVentures/CloudFlarePurgeCache/wiki/Find-&-Create-a-CloudFlare-API-Token)).  
 
 ![CloudFlare Purge Module Settings](https://github.com/UpendoVentures/CloudFlarePurgeCache/blob/01.00.01/.github/Images/uvm-cfpc-module-settings.png)  
 
