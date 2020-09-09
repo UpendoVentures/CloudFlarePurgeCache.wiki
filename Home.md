@@ -16,6 +16,8 @@ IMAGE
 
 5. Click the button to clear the cache.  
 
+IMAGE
+
 If the settings are correct, you'll see an image like seen below.
 
 IMAGE
