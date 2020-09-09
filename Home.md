@@ -26,14 +26,5 @@ If the settings are not correct, you'll an error instead.
 
 ![CloudFlare Purge Cache Module Error](https://github.com/UpendoVentures/CloudFlarePurgeCache/blob/01.00.01/.github/Images/uvm-cfpc-failure.png)  
 
-## How to Troubleshoot  
-If you're running into issues, update the DotNetNuke.Log4Net.config file in the root of your website to have the Debug setting turned on like seen below.  
-
-`<level value="Debug" />`  
-
-You'll find the troubleshooting details logged in the log file for the current date in the following folder, as shown in the example below (requires file system access).    
-
-`/Portals/_default/Logs/2020.09.09.log.resources`  
-
 ## Thank You  
 Huge thanks to [David Poindexter](https://github.com/david-poindexter) and [Daniel Valadas](https://github.com/valadas) for getting this first release ready.  
