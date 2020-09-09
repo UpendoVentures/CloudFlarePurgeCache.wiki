@@ -8,7 +8,7 @@ You'll find the troubleshooting details logged in the log file for the current d
 
 `/Portals/_default/Logs/2020.09.09.log.resources`  
 
-Look for a section similar to what's shown below and attempt to be sure that the values match what you expect and what the [CloudFlare API `purge_cache` documentation expects](https://api.cloudflare.com/#zone-purge-all-files).  
+Look for a section similar to what's shown below and attempt to be sure that the values match what you expect and what the [CloudFlare API `purge_cache` documentation](https://api.cloudflare.com/#zone-purge-all-files) expects.  
 
 ![Troubleshoot Log](https://github.com/UpendoVentures/CloudFlarePurgeCache/blob/master/.github/Images/uvm-troubleshooting-log-01.png)  
 
