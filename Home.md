@@ -27,4 +27,4 @@ If the settings are not correct, you'll see an error instead.  If this occurs, r
 ![CloudFlare Purge Cache Module Error](https://github.com/UpendoVentures/CloudFlarePurgeCache/blob/01.00.01/.github/Images/uvm-cfpc-failure.png)  
 
 ## Thank You  
-Huge thanks to [David Poindexter](https://github.com/david-poindexter) and [Daniel Valadas](https://github.com/valadas) for getting this first release ready.  
+Huge thanks to [David Poindexter](https://github.com/david-poindexter) and [Daniel Valadas](https://github.com/valadas) for helping with the first release.  
