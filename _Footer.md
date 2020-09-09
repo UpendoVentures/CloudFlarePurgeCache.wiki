@@ -1,0 +1,1 @@
+Proudly released & maintained by [Upendo Ventures](https://upendoventures.com) for the [Official DNN Community](https://dnncommunity.org)
